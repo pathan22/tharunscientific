@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS tharun scientific </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="flower.png">
+    <link rel="icon" type="image/png/jpg" href="photos/ifav.png">
+
+  <body>
+   
+    <header>
+      <nav class="navbar">
+        <img src="photos/ifav.png" alt="icon" width="60px" height="60px">
+        <a class="logo" href="INDEX.HTML">THARUN SCIENTIFIC</a>
+        <ul class="menu-links">
+          <li><span id="close-menu-btn" class="material-symbols-outlined">close</span></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="order.html">Orders</a></li>
+          <li><a href="about.html">About us</a></li>
+          <!-- <li><a href="products.html">products</a></li> -->
+          <!-- <li><a href="#">servey data</a></li> -->
+          <!-- <li><a href="team.html">members</a></li> -->
+        </ul>
+        <span id="hamburger-btn" class="material-symbols-outlined">menu</span>
+      </nav>
+    </header>
+   
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #775a73);
+      color: #f8fafc;
+      background-image: url("photos/flower.jpg");
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 0;
+       background-position: center;
+  background-size: cover;
+  display: flex;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-top: 55px;
+      margin-bottom: 30px;
+      color: #704f7089;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .member-card {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 20px;
+      width: 80%;
+      max-width: 900px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .member-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 25px rgba(216, 56, 248, 0.2);
+    }
+
+    .member-photo {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-right: 30px;
+      border: 3px solid #252424c6;
+    }
+
+    .member-info {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .member-info h2 {
+      margin: 0;
+      color: #ad5dadc4;
+      font-size: 1.4rem;
+    }
+
+    .member-info p {
+      margin: 0;
+      font-size: 1rem;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <!-- <h1>Team</h1> -->
+
+  <div class="member-card">
+    <img src="photos/adil.jpg" alt="P. Adil Khan" class="member-photo" />
+    <div class="member-info">
+      <h2>P. Adil Khan</h2>
+      <p><strong>Roll No:</strong> 232U1A3735</p>
+      <p><strong>Department:</strong> CSE (Cyber Security)</p>
+      <p><strong>Year:</strong> 3rd Year</p>
+      <p><strong>Role:</strong> Team Leader</p>
+    </div>
+  </div>
+
+  <div class="member-card">
+    <img src="photos/faizu.jpg" alt="Sk. Faizu" class="member-photo" />
+    <div class="member-info">
+      <h2>Sk. Faizu</h2>
+      <p><strong>Roll No:</strong> 232U1A3747</p>
+      <p><strong>Department:</strong> CSE (Cyber Security)</p>
+      <p><strong>Year:</strong> 3rd Year</p>
+      <p><strong>Role:</strong> Designer</p>
+    </div>
+  </div>
+
+  <div class="member-card">
+    <img src="photos/sahil.jpg" alt="Sk. Sahil" class="member-photo" />
+    <div class="member-info">
+      <h2>Sk. Sahil</h2>
+      <p><strong>Roll No:</strong> 232U1A3750</p>
+      <p><strong>Department:</strong> CSE (Cyber Security)</p>
+      <p><strong>Year:</strong> 3rd Year</p>
+      <p><strong>Role:</strong> Editor</p>
+    </div>
+  </div>
+
+  <div class="member-card">
+    <img src="photos/saif.jpg" alt="Md. Saif" class="member-photo" />
+    <div class="member-info">
+      <h2>Md. Saif</h2>
+      <p><strong>Roll No:</strong> 232U1A3726</p>
+      <p><strong>Department:</strong> CSE (Cyber Security)</p>
+      <p><strong>Year:</strong> 3rd Year</p>
+      <p><strong>Role:</strong> Editor</p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+<!-- Floating Social Buttons -->
+<div class="social-icons">
+  
+  <!-- WhatsApp -->
+  <a href="https://wa.me/917989114508" target="_blank" rel="noopener" class="whatsapp">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="40" alt="WhatsApp">
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/tharunscientific.kdp/" target="_blank" rel="noopener" class="instagram">
+    <img src="photos/insta.png" width="40" alt="Instagram">
+  </a>
+
+</div>
+
+<style>
+.social-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.social-icons a img {
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
+}
+
+/* Colors (optional glow effect) */
+.whatsapp img {
+  background: #25D366;
+  padding: 8px;
+}
+
+.instagram img {
+  background: #E1306C;
+  padding: 8px;
+}
+</style>
+
+
+
+
+
+
+
+
+
+   <script>
+      const header = document.querySelector("header");
+      const hamburgerBtn = document.querySelector("#hamburger-btn");
+      const closeMenuBtn = document.querySelector("#close-menu-btn");
+
+      // Toggle mobile menu on hamburger button click
+      hamburgerBtn.addEventListener("click", () => header.classList.toggle("show-mobile-menu"));
+
+      // Close mobile menu on close button click
+      closeMenuBtn.addEventListener("click", () => hamburgerBtn.click());
+    </script>
+    
+</body>
+</html>

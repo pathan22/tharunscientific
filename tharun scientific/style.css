@@ -1,0 +1,328 @@
+/* Importing Google font - Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+/* 🔥 FIX OVERLAP */
+body {
+  margin: 0;
+  padding-top: 90px;
+  font-family: sans-serif;
+}
+
+/* Header */
+.apple-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Navbar */
+.apple-nav {
+  width: 90%;
+  max-width: 1000px;
+  padding: 12px 20px;
+  margin-top: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-radius: 40px;
+
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  background: rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Logo */
+.logo {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Links (DESKTOP) */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+/* Link style */
+.nav-links a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* Hide close button on desktop */
+.close-btn {
+  display: none;
+}
+
+/* Mobile menu button */
+.menu-btn {
+  display: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 768px) {
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    height: 100vh;
+
+    background: rgba(0,0,0,0.95);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    transition: right 0.4s ease;
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links a {
+    font-size: 20px;
+    color: white;
+  }
+
+  /* SHOW close button in mobile */
+  .close-btn {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+.mouse-light {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0,123,255,0.25), transparent);
+  pointer-events: none;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-text {
+  animation: fadeUp 1.8s ease;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+  .hero {
+  height: 100vh;
+  background: #000; /* pure black like Apple */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-text h1 {
+  
+  text-shadow: 0 0 20px rgba(255,255,255,0.2);
+  font-size: 52px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.hero-text p {
+  font-size: 20px;
+  color: #aaa;
+  margin: 15px 0 25px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.outline {
+  border: 1px solid #555;
+  color: white;
+}
+
+.light:hover {
+  background: #ddd;
+}
+
+.outline:hover {
+  border-color: white;
+}
+
+
+/* products */
+
+
+  body {
+     background: black;
+  color: white;
+  margin: 0;
+  padding-top: 80px; /* navbar height ke equal */
+}
+
+#products {
+  padding: 100px 20px 40px; /* top padding bada kiya */
+}
+
+#products h2 {
+  text-align: center;
+}
+
+.order-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.products {
+  .products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: left;
+  transition: all 0.4s ease;
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: rgb(63, 61, 61);
+}
+
+/* Text */
+.card p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* 🔥 Smooth Hover (Apple Style) */
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.189);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* 🔥 Hover Animation */
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+/* WhatsApp Button */
+.order-btn {
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.order-btn:hover {
+  background: #1ebe5d;
+}

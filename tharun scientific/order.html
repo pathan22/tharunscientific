@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS tharun scientific </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png/jpg" href="photos/ifav.png">
+  </head>
+  <body>
+    
+    
+   <header class="apple-header">
+  <nav class="apple-nav">
+    
+    <div class="logo">Tharun Scientific</div>
+
+    <ul class="nav-links">
+      <li><span class="close-btn" id="close-btn">✕</span></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="order.html">Orders</a></li>
+      <li><a href="location.html">Location</a></li>
+    </ul>
+
+    <!-- Mobile menu button -->
+    <div class="menu-btn" id="menu-btn">☰</div>
+   
+
+  </nav>
+  
+</header>
+<style>
+
+ body {
+  background: black;
+  color: white;
+}
+  
+    .contact-container {
+    max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  border-radius: 20px;
+
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+
+  color: white;
+  text-align: center;
+}
+
+/* Heading */
+.contact-container h2 {
+  margin-bottom: 10px;
+}
+
+.contact-container h3 {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+/* Floating Inputs */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Inputs + textarea */
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.05);
+  color: white;
+  font-size: 14px;
+}
+
+/* Textarea height */
+.input-group textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Floating Label */
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 13px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+/* Focus animation */
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+  top: -8px;
+  left: 10px;
+  font-size: 11px;
+  color: white;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .contact-container {
+    margin: 80px 15px;
+    padding: 20px;
+  }
+}
+  </style>
+</head>
+
+  
+    <!-- <h1>Order here</h1>
+    <p>We’d love to take order from you! Please fill out the form below .</p> -->
+  
+<div class="contact-container">
+
+  <h2>We’d love to take order from you!</h2>
+  <h3>Please fill out the form below and tell us your product</h3>
+
+  <form action="https://formspree.io/f/xjgjbwva" method="post">
+
+    <!-- Name -->
+    <div class="input-group">
+      <input type="text" id="name" name="name" required title="Full Name">
+      <label for="name">Full Name</label>
+    </div>
+
+    <!-- Phone -->
+    <div class="input-group">
+      <input type="number" id="number" name="number" required title="Phone Number">
+      <label for="number">Phone Number</label>
+    </div>
+
+    <!-- Product -->
+    <div class="input-group">
+      <textarea id="product" name="message" required placeholder="Enter product name"></textarea>
+      <label>Product Name</label>
+    </div>
+
+    <!-- Address -->
+    <div class="input-group">
+      <textarea id="address" name="address" required placeholder="Enter delivery address"></textarea>
+      <label>Delivery Address</label>
+    </div>
+
+    <button type="submit">Send Order 🚀</button>
+
+  </form>
+
+</div>
+
+  <footer>
+    &copy; 2025 tharun scientific | All Rights Reserved 🌿
+  </footer>
+
+
+  
+
+  
+ 
+<script src="script.js"></script>
+
+</body>
+</html>
